@@ -46,19 +46,6 @@ No other setup is needed: all libraries used are preinstalled in Colab.
 - The test set is used only in sections 7 to 9, after the main model (default HistGB) has been chosen from cross-validation.
 - The slowest cells are section 6 (random search) and section 8 (the ablation runs cross-validation 30 times).
 
-## Main results (test set, 22,841 URLs, 3,150 phishing)
-
-| Model | Precision | Recall | F1 | PR-AUC |
-|---|---|---|---|---|
-| HistGB, default (main model) | 0.835 | 0.940 | 0.885 | 0.965 |
-| HistGB, tuned | 0.854 | 0.940 | 0.895 | 0.968 |
-| Random forest, default | 0.932 | 0.879 | 0.905 | 0.955 |
-
-Your numbers should match these if you run the notebook unchanged with the same library versions.
-## Generative AI use
-
-See section 1.3 of the report for the declaration of generative AI use.
-
 ## Licence and citation
 
 The code is submitted as university coursework. The dataset is licensed CC BY 4.0: cite it as Dam Minh and Tran Cong (2026), DOI 10.17632/65z9twcx3r.2.
